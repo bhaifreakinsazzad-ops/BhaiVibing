@@ -1,0 +1,171 @@
+# DhandaBuzz
+
+DhandaBuzz is a Bangladesh-first AI Business Operating System built with Expo Router, React Native, TypeScript, and an optional Supabase backend.
+
+It includes:
+- Premium dark green / liquid-glass UI
+- Free-first AI Launch Studio
+- 40-model AI provider catalog
+- Customer Follow-up Center
+- Digital Marketing department
+- Development department
+- Marketplace
+- Service requests
+- Manual payment proof verification
+- Admin control room
+- Mock/offline fallback
+
+## Run Locally
+
+```bash
+npm install
+npx expo start
+```
+
+Use `w` for web, `i` for iOS, and `a` for Android.
+
+## Demo Login
+
+- Normal demo: any email + password `demo1234`
+- Admin demo: `admin@example.com` + `demo1234`
+
+## Main Paths
+
+- `/` landing
+- `/login`
+- `/signup`
+- `/dashboard`
+- `/ai-hub`
+- `/crm`
+- `/departments`
+- `/provider-status`
+- `/marketplace`
+- `/service-request`
+- `/payment`
+- `/payment-history`
+- `/support`
+- `/admin`
+
+## Environment
+
+Copy `.env.example` to `.env`.
+
+### Client env
+
+```env
+EXPO_PUBLIC_SUPABASE_URL=
+EXPO_PUBLIC_SUPABASE_ANON_KEY=
+EXPO_PUBLIC_USE_EDGE_AI=false
+EXPO_PUBLIC_AI_EDGE_FUNCTION_URL=
+EXPO_PUBLIC_OPENAI_API_KEY=
+EXPO_PUBLIC_SUPABASE_BUCKET_PAYMENT_PROOFS=payment-proofs
+```
+
+### Server env for Supabase Edge Function
+
+```env
+OPENAI_API_KEY=
+SUPABASE_URL=
+SUPABASE_SERVICE_ROLE_KEY=
+GEMINI_API_KEY=
+GROQ_API_KEY=
+OPENROUTER_API_KEY=
+HUGGINGFACE_API_KEY=
+CLOUDFLARE_ACCOUNT_ID=
+CLOUDFLARE_API_TOKEN=
+POLLINATIONS_ENABLED=true
+```
+
+Important:
+- Do not ship `EXPO_PUBLIC_OPENAI_API_KEY` in production.
+- Use the Supabase Edge Function path for production AI calls.
+- Missing env vars should never crash the app; mock fallback remains active.
+
+## Supabase Setup
+
+1. Create a Supabase project.
+2. Run `supabase/schema.sql`.
+3. Confirm the `payment-proofs` bucket exists and is private.
+4. Add the Supabase URL and anon key to `.env`.
+5. Deploy `supabase/functions/generate-content/index.ts`.
+6. Restart the app with `npx expo start --clear`.
+
+## Payment Proof Upload
+
+1. User selects a payment method.
+2. User uploads a screenshot from the device gallery.
+3. User enters sender number, transaction ID, and amount.
+4. Payment is stored as `verification_pending`.
+5. Admin manually verifies or rejects it.
+
+Payment methods stay unchanged:
+
+| Method | Number |
+|---|---|
+| bKash Personal | `01778307704` |
+| Nagad Personal | `01677975845` |
+| Upay Personal | `01677975845` |
+| Rocket Personal | `016779758453` |
+
+If Supabase is configured:
+- screenshot uploads to `payment-proofs`
+- path format is `userId/paymentId-timestamp.jpg`
+- record stores screenshot path and signed URL
+
+## CRM
+
+The Customer Follow-up Center stores:
+- Leads
+- Notes
+- Tasks
+- Activities
+
+Lead stages:
+- New
+- Contacted
+- Interested
+- Proposal Sent
+- Awaiting Payment
+- Paid
+- Delivered
+- Lost
+
+## Departments
+
+The app ships with:
+- Digital Marketing department
+- Development department
+
+Each service has:
+- AI Generate path
+- Request Expert path
+- BDT pricing
+- Timeline
+- Deliverables
+
+## Admin
+
+Admin can:
+- Verify or reject payments
+- Update request statuses
+- Approve or reject listings
+- Update support tickets
+- Manage CRM leads
+- Review AI provider status
+
+## Validation
+
+```bash
+npm install
+npx expo-doctor
+npx tsc --noEmit
+npm run lint
+npx expo export --platform web --clear
+```
+
+## Production Notes
+
+- Payment is never auto-verified.
+- Supabase is optional.
+- Mock mode remains available.
+- The app is beta-launch ready, but live merchant and API accounts are still required for full production scale.

@@ -1,0 +1,55 @@
+- generic [ref=e246]:
+  - generic [ref=e247]:
+    - generic [ref=e249] [cursor=pointer]: 
+    - generic [ref=e250]: Local Payment
+  - generic [ref=e252]:
+    - generic [ref=e253]:
+      - generic [ref=e254]: Payment Complete করুন
+      - generic [ref=e255]: নিচের যেকোনো payment method দিয়ে টাকা পাঠান। তারপর Transaction ID এবং screenshot submit করুন। Payment verify হলে আপনার order/request active হবে।
+    - generic [ref=e256]:
+      - generic [ref=e257]: 
+      - generic [ref=e258]:
+        - generic [ref=e259]: Payment For
+        - generic [ref=e260]: Facebook Marketing & Content
+    - generic [ref=e261]: Select Payment Method
+    - generic [ref=e262]:
+      - generic [ref=e263] [cursor=pointer]:
+        - generic [ref=e265]: bK
+        - generic [ref=e266]:
+          - generic [ref=e267]: bKash Personal
+          - generic [ref=e268]: 01778307704 · Personal
+      - generic [ref=e270] [cursor=pointer]:
+        - generic [ref=e272]: "N"
+        - generic [ref=e273]:
+          - generic [ref=e274]: Nagad Personal
+          - generic [ref=e275]: 01677975845 · Personal
+      - generic [active] [ref=e276] [cursor=pointer]:
+        - generic [ref=e278]: U
+        - generic [ref=e279]:
+          - generic [ref=e280]: Upay Personal
+          - generic [ref=e281]: 01677975845 · Personal
+        - generic [ref=e317]: 
+      - generic [ref=e282] [cursor=pointer]:
+        - generic [ref=e284]: R
+        - generic [ref=e285]:
+          - generic [ref=e286]: Rocket Personal
+          - generic [ref=e287]: 016779758453 · Personal
+    - generic [ref=e288]:
+      - generic [ref=e289]: Send Money To
+      - generic [ref=e290]: "01677975845"
+      - generic [ref=e291]: "Upay Personal · Account Type: Personal"
+      - generic [ref=e292] [cursor=pointer]:
+        - generic [ref=e293]: 
+        - generic [ref=e294]: Copy Number
+    - generic [ref=e295]: Sender Number
+    - textbox "যে number থেকে পাঠিয়েছেন (01XXXXXXXXX)" [ref=e296]: "01700000001"
+    - generic [ref=e297]: Transaction ID
+    - textbox "bKash/Nagad SMS থেকে Txn ID" [ref=e298]: TXNQA123456
+    - generic [ref=e299]: Amount (BDT)
+    - textbox "500" [ref=e300]
+    - generic [ref=e301]: Upload Screenshot
+    - generic [ref=e312] [cursor=pointer]:
+      - generic [ref=e315]: icon.png
+      - generic [ref=e316]: Screenshot attached
+    - generic [ref=e307] [cursor=pointer]: Payment Proof Submit করুন
+    - generic [ref=e308]: "Note: Verification automatic না। আমাদের team manually verify করে। সাধারণত 1-3 ঘন্টা সময় নেয়।"

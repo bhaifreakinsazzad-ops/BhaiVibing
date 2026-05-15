@@ -1,0 +1,48 @@
+- generic [ref=e19]:
+  - generic [ref=e20]:
+    - generic [ref=e22] [cursor=pointer]: 
+    - generic [ref=e23]: Admin · Light
+  - generic [ref=e25]:
+    - generic [ref=e27] [cursor=pointer]: Payments
+    - generic [ref=e29] [cursor=pointer]: Requests
+    - generic [ref=e31] [cursor=pointer]: Listings
+    - generic [ref=e33] [cursor=pointer]: Support
+  - generic [ref=e35]:
+    - generic [ref=e36]:
+      - generic [ref=e37]:
+        - generic [ref=e38]:
+          - generic [ref=e39]: Facebook Marketing & Content
+          - generic [ref=e40]: bKash Personal · Txn TXNQA654321
+          - generic [ref=e41]: Sender 01700000002 → Receiver 01778307704
+          - generic [ref=e42]: "User: u_mp3p5hvo"
+          - generic [ref=e43]: "Related request: REQ-MP3PPE09-16OC"
+        - generic [ref=e44]:
+          - generic [ref=e45]: ৳500
+          - generic [ref=e47]: Payment Verification Pending
+      - textbox "Admin note লিখুন" [ref=e50]
+      - generic [ref=e51]:
+        - generic [ref=e52] [cursor=pointer]:
+          - generic [ref=e53]: 
+          - generic [ref=e54]: Verify Payment
+        - generic [ref=e55] [cursor=pointer]:
+          - generic [ref=e56]: 
+          - generic [ref=e57]: Reject Payment
+    - generic [ref=e58]:
+      - generic [ref=e59]:
+        - generic [ref=e60]:
+          - generic [ref=e61]: Facebook Marketing & Content
+          - generic [ref=e62]: Upay Personal · Txn TXNQA123456
+          - generic [ref=e63]: Sender 01700000001 → Receiver 01677975845
+          - generic [ref=e64]: "User: u_mp3p5hvo"
+          - generic [ref=e65]: "Related request: REQ-MP3PPE09-16OC"
+        - generic [ref=e66]:
+          - generic [ref=e67]: ৳500
+          - generic [ref=e69]: Payment Rejected
+      - textbox "Admin note লিখুন" [ref=e72]: Duplicate proof - rejected in QA.
+      - generic [ref=e73]:
+        - generic [ref=e74] [cursor=pointer]:
+          - generic [ref=e75]: 
+          - generic [ref=e76]: Verify Payment
+        - generic [active] [ref=e77] [cursor=pointer]:
+          - generic [ref=e78]: 
+          - generic [ref=e79]: Reject Payment

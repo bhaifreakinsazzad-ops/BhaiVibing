@@ -1,0 +1,16 @@
+- generic [ref=e11]:
+  - generic [ref=e13]:
+    - generic [ref=e15]: DB
+    - generic [ref=e16]: DhandaBuzz
+  - generic [ref=e17]:
+    - generic [ref=e19]: আবার স্বাগতম! 👋
+    - generic [ref=e20]: লগইন করে আপনার DhandaBuzz অ্যাকাউন্টে ফিরে আসুন
+  - generic [ref=e21]:
+    - generic [ref=e22]: Email
+    - textbox "you@example.com" [ref=e24]
+    - generic [ref=e25]: Password
+    - textbox "আপনার পাসওয়ার্ড" [ref=e27]
+    - generic [ref=e29] [cursor=pointer]: Login করুন
+    - generic [ref=e32]: অথবা
+    - generic [ref=e35] [cursor=pointer]: নতুন? Free Signup করুন
+  - generic [ref=e37]: আপনার তথ্য সম্পূর্ণ সুরক্ষিত

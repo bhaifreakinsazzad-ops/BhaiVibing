@@ -1,0 +1,126 @@
+- generic [ref=e146]:
+  - generic [ref=e152]:
+    - generic [ref=e153]:
+      - generic [ref=e154]: Assalamu Alaikum, Rafiq Ahmed
+      - generic [ref=e155]: Bangladesh-first AI Business OS command center.
+    - generic [ref=e156]:
+      - generic [ref=e157]: 
+      - generic [ref=e158]: CRM, AI launch studio, service departments, and payment verification live in one premium panel.
+    - generic [ref=e159]:
+      - generic [ref=e160]:
+        - generic [ref=e161]: "0"
+        - generic [ref=e162]: AI Generations
+        - generic [ref=e163]: Saved history
+      - generic [ref=e164]:
+        - generic [ref=e165]: "2"
+        - generic [ref=e166]: Active Requests
+        - generic [ref=e167]: Live pipeline
+      - generic [ref=e168]:
+        - generic [ref=e169]: "1"
+        - generic [ref=e170]: Pending Payments
+        - generic [ref=e171]: Verification queue
+      - generic [ref=e172]:
+        - generic [ref=e173]: "1"
+        - generic [ref=e174]: Verified Payments
+        - generic [ref=e175]: Approved orders
+      - generic [ref=e176]:
+        - generic [ref=e177]: "2"
+        - generic [ref=e178]: Support Tickets
+        - generic [ref=e179]: Open conversations
+      - generic [ref=e180]:
+        - generic [ref=e181]: "100"
+        - generic [ref=e182]: Maals Balance
+        - generic [ref=e183]: Wallet credits
+    - generic [ref=e185]:
+      - generic [ref=e186]: Quick Actions
+      - generic [ref=e187]: Go straight to the business tools.
+    - generic [ref=e188]:
+      - generic [ref=e189] [cursor=pointer]:
+        - generic [ref=e191]: 
+        - generic [ref=e192]: AI Launch Studio
+        - generic [ref=e193]: Generate content and briefs
+      - generic [ref=e194] [cursor=pointer]:
+        - generic [ref=e196]: 
+        - generic [ref=e197]: Customer Follow-up
+        - generic [ref=e198]: Lead list and follow-up
+      - generic [ref=e199] [cursor=pointer]:
+        - generic [ref=e201]: 
+        - generic [ref=e202]: Departments
+        - generic [ref=e203]: Marketing and development
+      - generic [ref=e204] [cursor=pointer]:
+        - generic [ref=e206]: 
+        - generic [ref=e207]: Provider Status
+        - generic [ref=e208]: AI providers and fallback
+      - generic [ref=e209] [cursor=pointer]:
+        - generic [ref=e211]: 
+        - generic [ref=e212]: Marketplace
+        - generic [ref=e213]: Ready-to-buy assets
+      - generic [ref=e214] [cursor=pointer]:
+        - generic [ref=e216]: 
+        - generic [ref=e217]: Payment Proof
+        - generic [ref=e218]: Manual payment verify flow
+    - generic [ref=e219]:
+      - generic [ref=e221]:
+        - generic [ref=e222]: Latest Activity
+        - generic [ref=e223]: Most recent user data from your workspace.
+      - generic [ref=e224]:
+        - generic [ref=e225]:
+          - generic [ref=e226]:
+            - generic [ref=e227]:
+              - generic [ref=e228]: Facebook Marketing & Content
+              - generic [ref=e229]: GlowMart BD · ৳5,000 - ৳10,000
+              - generic [ref=e230]: "Request ID: REQ-2025-0512-0012"
+            - generic [ref=e232]: In Progress
+          - generic [ref=e234] [cursor=pointer]: Open Request
+        - generic [ref=e235]:
+          - generic [ref=e236]:
+            - generic [ref=e237]:
+              - generic [ref=e238]: AI Growth Blueprint
+              - generic [ref=e239]: bKash · Txn
+              - generic [ref=e240]: "Receiver:"
+            - generic [ref=e242]: Paid / Verified
+          - generic [ref=e244] [cursor=pointer]: Open Payment History
+        - generic [ref=e245]:
+          - generic [ref=e246]:
+            - generic [ref=e247]:
+              - generic [ref=e248]: Payment verify হচ্ছে না
+              - generic [ref=e249]: Support conversation
+            - generic [ref=e251]: Open
+          - generic [ref=e253] [cursor=pointer]: Open Support
+    - generic [ref=e254]:
+      - generic [ref=e256]:
+        - generic [ref=e257]: Bangladesh Business Journey
+        - generic [ref=e258]: AI → Expert request → payment verification → active delivery
+      - generic [ref=e259]:
+        - generic [ref=e260]:
+          - generic [ref=e262]: Free-first AI
+          - generic [ref=e264]: CRM follow-up
+          - generic [ref=e266]: Digital Marketing
+          - generic [ref=e268]: Development
+          - generic [ref=e270]: Manual payment
+        - generic [ref=e271]: Use the AI Launch Studio to create content or briefs, move them into the Customer Follow-up Center, request an expert from the Marketing or Development departments, then complete payment verification before delivery starts.
+  - tablist [ref=e273]:
+    - tab "  Home" [selected] [ref=e275] [cursor=pointer]:
+      - generic [ref=e276]:
+        - generic [ref=e278]: 
+        - generic [ref=e280]: 
+      - generic [ref=e281]: Home
+    - tab "  Requests" [ref=e283] [cursor=pointer]:
+      - generic [ref=e284]:
+        - generic [ref=e286]: 
+        - generic [ref=e288]: 
+      - generic [ref=e289]: Requests
+    - tab " " [ref=e291] [cursor=pointer]:
+      - generic [ref=e292]:
+        - generic [ref=e295]: 
+        - generic [ref=e298]: 
+    - tab "  Marketplace" [ref=e300] [cursor=pointer]:
+      - generic [ref=e301]:
+        - generic [ref=e303]: 
+        - generic [ref=e305]: 
+      - generic [ref=e306]: Marketplace
+    - tab "  Profile" [ref=e308] [cursor=pointer]:
+      - generic [ref=e309]:
+        - generic [ref=e311]: 
+        - generic [ref=e313]: 
+      - generic [ref=e314]: Profile

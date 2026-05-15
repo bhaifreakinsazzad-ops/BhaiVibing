@@ -1,0 +1,124 @@
+- generic [ref=e113]:
+  - generic [ref=e114]:
+    - generic [ref=e115]: Customer Follow-up Center
+    - generic [ref=e116]: Simple Bangladesh-first CRM for leads, follow-ups, notes, tasks, and AI reply help.
+  - generic [ref=e117]:
+    - generic [ref=e118]:
+      - generic [ref=e119]: Total Leads
+      - generic [ref=e120]: "1"
+    - generic [ref=e121]:
+      - generic [ref=e122]: Due Follow-ups
+      - generic [ref=e123]: "0"
+    - generic [ref=e124]:
+      - generic [ref=e125]: Awaiting Payment
+      - generic [ref=e126]: "0"
+    - generic [ref=e127]:
+      - generic [ref=e128]: Paid / Active
+      - generic [ref=e129]: "0"
+  - generic [ref=e130]:
+    - generic [ref=e132]:
+      - generic [ref=e133]: Add Lead
+      - generic [ref=e134]: Create a new customer record in the follow-up center.
+    - generic [ref=e135]:
+      - textbox "Customer name" [ref=e136]
+      - textbox "Phone number" [ref=e137]
+      - textbox "Email (optional)" [ref=e138]
+      - generic [ref=e139]:
+        - generic [ref=e140]: Source
+        - generic [ref=e141]:
+          - generic [ref=e143] [cursor=pointer]: Facebook
+          - generic [ref=e145] [cursor=pointer]: Instagram
+          - generic [ref=e147] [cursor=pointer]: TikTok
+          - generic [ref=e149] [cursor=pointer]: Website
+          - generic [ref=e151] [cursor=pointer]: Referral
+          - generic [ref=e153] [cursor=pointer]: WhatsApp
+          - generic [ref=e155] [cursor=pointer]: Manual
+          - generic [ref=e157] [cursor=pointer]: Other
+      - textbox "Interest / service" [ref=e158]: Facebook Marketing & Content
+      - textbox "Budget" [ref=e159]: ৳15,000
+      - generic [ref=e160]:
+        - generic [ref=e161]: Lead status
+        - generic [ref=e162]:
+          - generic [ref=e164] [cursor=pointer]: new
+          - generic [ref=e166] [cursor=pointer]: contacted
+          - generic [ref=e168] [cursor=pointer]: interested
+          - generic [ref=e170] [cursor=pointer]: proposal_sent
+          - generic [ref=e172] [cursor=pointer]: awaiting_payment
+          - generic [ref=e174] [cursor=pointer]: paid
+          - generic [ref=e176] [cursor=pointer]: delivered
+          - generic [ref=e178] [cursor=pointer]: lost
+      - textbox "Next follow-up date (optional)" [ref=e179]
+      - textbox "Short notes" [ref=e180]
+      - generic [active] [ref=e181] [cursor=pointer]:
+        - generic [ref=e182]: 
+        - generic [ref=e183]: Add Lead
+  - generic [ref=e184]:
+    - generic [ref=e186]:
+      - generic [ref=e187]: Lead Pipeline
+      - generic [ref=e188]: Your leads only
+    - generic [ref=e208] [cursor=pointer]:
+      - generic [ref=e209]:
+        - generic [ref=e210]: TechZone BD
+        - generic [ref=e212]: New
+      - generic [ref=e213]: Facebook · Facebook Marketing & Content · ৳15,000
+      - generic [ref=e214]: "Next follow-up: 5/14/2026"
+  - generic [ref=e215]:
+    - generic [ref=e217]:
+      - generic [ref=e218]: TechZone BD
+      - generic [ref=e219]: 01712345678 · Facebook Marketing & Content
+    - generic [ref=e220]:
+      - generic [ref=e222]: New
+      - generic [ref=e224]: Facebook
+    - generic [ref=e225]: Interested in social media marketing and website launch.
+    - generic [ref=e226]:
+      - generic [ref=e227]: Update status
+      - generic [ref=e229]:
+        - generic [ref=e231] [cursor=pointer]: new
+        - generic [ref=e233] [cursor=pointer]: contacted
+        - generic [ref=e235] [cursor=pointer]: interested
+        - generic [ref=e237] [cursor=pointer]: proposal_sent
+        - generic [ref=e239] [cursor=pointer]: awaiting_payment
+        - generic [ref=e241] [cursor=pointer]: paid
+        - generic [ref=e243] [cursor=pointer]: delivered
+        - generic [ref=e245] [cursor=pointer]: lost
+    - generic [ref=e246]:
+      - generic [ref=e247]: AI Follow-up Message
+      - generic [ref=e248]:
+        - generic [ref=e249]: Language
+        - generic [ref=e250]:
+          - generic [ref=e252] [cursor=pointer]: Bangla
+          - generic [ref=e254] [cursor=pointer]: Banglish
+          - generic [ref=e256] [cursor=pointer]: English
+      - generic [ref=e257] [cursor=pointer]:
+        - generic [ref=e258]: 
+        - generic [ref=e259]: Generate Follow-up
+    - generic [ref=e260]:
+      - generic [ref=e261]: Add Note
+      - textbox "Admin or client note" [ref=e262]
+      - generic [ref=e263] [cursor=pointer]:
+        - generic [ref=e264]: 
+        - generic [ref=e265]: Save Note
+    - generic [ref=e266]:
+      - generic [ref=e267]: Add Follow-up Task
+      - textbox "Task title" [ref=e268]
+      - textbox "Due date (optional)" [ref=e269]
+      - generic [ref=e270] [cursor=pointer]:
+        - generic [ref=e271]: 
+        - generic [ref=e272]: Save Task
+    - generic [ref=e273]:
+      - generic [ref=e274]: Timeline
+      - generic [ref=e278]:
+        - generic [ref=e279]: created
+        - generic [ref=e280]: Lead created for TechZone BD
+    - generic [ref=e282]: Notes & Tasks
+  - generic [ref=e193]:
+    - generic [ref=e195]:
+      - generic [ref=e196]: Follow-up Focus
+      - generic [ref=e197]: Today’s follow-ups and overdue items
+    - generic [ref=e199]: No follow-ups due right now.
+  - generic [ref=e200]:
+    - generic [ref=e202]:
+      - generic [ref=e203]: Admin View
+      - generic [ref=e204]: All lead data stays in one place for the admin room.
+    - generic [ref=e205]: The same lead list can be filtered for owner-only view or admin-wide view. That keeps the Bangladeshi customer flow simple while preserving the control room for staff.
+    - generic [ref=e207] [cursor=pointer]: Open Admin Control Room

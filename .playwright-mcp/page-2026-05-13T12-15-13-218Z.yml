@@ -1,0 +1,43 @@
+- generic [ref=e88]:
+  - generic [ref=e89]:
+    - generic [ref=e91] [cursor=pointer]: 
+    - generic [ref=e92]:
+      - generic [ref=e94]: DB
+      - generic [ref=e95]: DhandaBuzz
+  - generic [ref=e96]:
+    - generic [ref=e98]: 
+    - generic [ref=e99]: Free Signup করুন
+    - generic [ref=e100]: মাত্র ১ মিনিটে account তৈরি করে full AI Generator access নিন
+    - generic [ref=e101]:
+      - generic [ref=e102]:
+        - generic [ref=e103]: 
+        - generic [ref=e104]: Full AI Content Generator
+      - generic [ref=e105]:
+        - generic [ref=e106]: 
+        - generic [ref=e107]: ১০০ ফ্রি Maals Credits
+      - generic [ref=e108]:
+        - generic [ref=e109]: 
+        - generic [ref=e110]: কোনো ক্রেডিট কার্ড দরকার নেই
+  - generic [ref=e111]:
+    - generic [ref=e112]: আপনার নাম
+    - generic [ref=e113]:
+      - generic [ref=e114]: 
+      - 'textbox "যেমন: Rafiq Ahmed" [ref=e115]': Rafiq Ahmed
+    - generic [ref=e116]: Email
+    - generic [ref=e117]:
+      - generic [ref=e118]: 
+      - textbox "you@example.com" [ref=e119]: rafiq.buzz@example.com
+    - generic [ref=e120]: Phone (Optional)
+    - generic [ref=e121]:
+      - generic [ref=e122]: 
+      - textbox "01XXXXXXXXX" [ref=e123]: "01700111222"
+    - generic [ref=e124]: Password
+    - generic [ref=e125]:
+      - generic [ref=e126]: 
+      - textbox "কমপক্ষে ৬ অক্ষর" [ref=e127]: demo1234
+      - generic [ref=e129] [cursor=pointer]: 
+    - generic [ref=e133] [cursor=pointer]: আমি Terms এবং Privacy Policy মেনে নিচ্ছি
+    - generic [ref=e134] [cursor=pointer]:
+      - generic [ref=e135]: 
+      - generic [ref=e136]: Account তৈরি করুন
+    - generic [ref=e138] [cursor=pointer]: আগে থেকে account আছে? Login করুন

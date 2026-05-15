@@ -1,0 +1,70 @@
+- generic [ref=e11]:
+  - generic [ref=e12]:
+    - generic [ref=e13]: Customer Follow-up Center
+    - generic [ref=e14]: Simple Bangladesh-first CRM for leads, follow-ups, notes, tasks, and AI reply help.
+  - generic [ref=e15]:
+    - generic [ref=e16]:
+      - generic [ref=e17]: Total Leads
+      - generic [ref=e18]: "0"
+    - generic [ref=e19]:
+      - generic [ref=e20]: Due Follow-ups
+      - generic [ref=e21]: "0"
+    - generic [ref=e22]:
+      - generic [ref=e23]: Awaiting Payment
+      - generic [ref=e24]: "0"
+    - generic [ref=e25]:
+      - generic [ref=e26]: Paid / Active
+      - generic [ref=e27]: "0"
+  - generic [ref=e28]:
+    - generic [ref=e30]:
+      - generic [ref=e31]: Add Lead
+      - generic [ref=e32]: Create a new customer record in the follow-up center.
+    - generic [ref=e33]:
+      - textbox "Customer name" [ref=e34]
+      - textbox "Phone number" [ref=e35]
+      - textbox "Email (optional)" [ref=e36]
+      - generic [ref=e37]:
+        - generic [ref=e38]: Source
+        - generic [ref=e39]:
+          - generic [ref=e41] [cursor=pointer]: Facebook
+          - generic [ref=e43] [cursor=pointer]: Instagram
+          - generic [ref=e45] [cursor=pointer]: TikTok
+          - generic [ref=e47] [cursor=pointer]: Website
+          - generic [ref=e49] [cursor=pointer]: Referral
+          - generic [ref=e51] [cursor=pointer]: WhatsApp
+          - generic [ref=e53] [cursor=pointer]: Manual
+          - generic [ref=e55] [cursor=pointer]: Other
+      - textbox "Interest / service" [ref=e56]: Facebook Marketing & Content
+      - textbox "Budget" [ref=e57]: ৳15,000
+      - generic [ref=e58]:
+        - generic [ref=e59]: Lead status
+        - generic [ref=e60]:
+          - generic [ref=e62] [cursor=pointer]: new
+          - generic [ref=e64] [cursor=pointer]: contacted
+          - generic [ref=e66] [cursor=pointer]: interested
+          - generic [ref=e68] [cursor=pointer]: proposal_sent
+          - generic [ref=e70] [cursor=pointer]: awaiting_payment
+          - generic [ref=e72] [cursor=pointer]: paid
+          - generic [ref=e74] [cursor=pointer]: delivered
+          - generic [ref=e76] [cursor=pointer]: lost
+      - textbox "Next follow-up date (optional)" [ref=e77]
+      - textbox "Short notes" [ref=e78]
+      - generic [ref=e80] [cursor=pointer]: Add Lead
+  - generic [ref=e81]:
+    - generic [ref=e83]:
+      - generic [ref=e84]: Lead Pipeline
+      - generic [ref=e85]: Your leads only
+    - generic [ref=e87]:
+      - generic [ref=e88]: No leads yet
+      - generic [ref=e89]: Add your first customer lead to start tracking follow-ups.
+  - generic [ref=e90]:
+    - generic [ref=e92]:
+      - generic [ref=e93]: Follow-up Focus
+      - generic [ref=e94]: Today’s follow-ups and overdue items
+    - generic [ref=e96]: No follow-ups due right now.
+  - generic [ref=e97]:
+    - generic [ref=e99]:
+      - generic [ref=e100]: Admin View
+      - generic [ref=e101]: All lead data stays in one place for the admin room.
+    - generic [ref=e102]: The same lead list can be filtered for owner-only view or admin-wide view. That keeps the Bangladeshi customer flow simple while preserving the control room for staff.
+    - generic [ref=e104] [cursor=pointer]: Open Admin Control Room

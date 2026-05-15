@@ -1,0 +1,26 @@
+{
+  "extends": "expo/tsconfig.base",
+  "compilerOptions": {
+    "strict": true,
+    "paths": {
+      "@/*": [
+        "./*"
+      ]
+    }
+  },
+  "include": [
+    "**/*.ts",
+    "**/*.tsx",
+    ".expo/types/**/*.ts",
+    "expo-env.d.ts"
+  ],
+  "exclude": [
+    "_freakin_si_ref",
+    "_levelup_ref",
+    "_release_v5_staging",
+    "_release_v5_staging_fixed",
+    "_production_prep_staging",
+    "inspect-archive",
+    "supabase/functions"
+  ]
+}

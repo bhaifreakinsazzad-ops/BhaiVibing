@@ -1,0 +1,7 @@
+Total messages: 13 (Errors: 3, Warnings: 8)
+Returning 4 messages for level "error"
+
+[ERROR] Unexpected text node: . A text node cannot be a child of a <View>. @ http://localhost:8081/node_modules/expo-router/entry.bundle?platform=web&dev=true&hot=false&lazy=true&transform.routerRoot=app:2508
+[ERROR] Unexpected text node: . A text node cannot be a child of a <View>. @ http://localhost:8081/node_modules/expo-router/entry.bundle?platform=web&dev=true&hot=false&lazy=true&transform.routerRoot=app:2508
+[ERROR] Unexpected text node: . A text node cannot be a child of a <View>. @ http://localhost:8081/node_modules/expo-router/entry.bundle?platform=web&dev=true&hot=false&lazy=true&transform.routerRoot=app:2508
+[ERROR] Unexpected text node: . A text node cannot be a child of a <View>. @ http://localhost:8081/node_modules/expo-router/entry.bundle?platform=web&dev=true&hot=false&lazy=true&transform.routerRoot=app:2508

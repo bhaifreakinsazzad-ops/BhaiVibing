@@ -1,0 +1,121 @@
+- generic [ref=e85]:
+  - generic [ref=e91]:
+    - generic [ref=e92]:
+      - generic [ref=e94] [cursor=pointer]: 
+      - generic [ref=e95]: Dashboard
+      - generic [ref=e97] [cursor=pointer]: 
+    - generic [ref=e99]:
+      - generic [ref=e100]: আসসালামু আলাইকুম 👋
+      - generic [ref=e101]:
+        - generic [ref=e102]: QA User
+        - generic [ref=e103]:
+          - generic [ref=e104]: 
+          - generic [ref=e105]: STARTER Plan
+    - generic [ref=e106]:
+      - generic [ref=e107]:
+        - generic [ref=e109]: 
+        - generic [ref=e110]: AI Generations
+        - generic [ref=e111]: "124"
+        - generic [ref=e112]: এই মাসে
+      - generic [ref=e113]:
+        - generic [ref=e115]: 
+        - generic [ref=e116]: Active Requests
+        - generic [ref=e117]: "08"
+        - generic [ref=e118]: চলমান
+      - generic [ref=e119]:
+        - generic [ref=e121]: 
+        - generic [ref=e122]: Pending Payments
+        - generic [ref=e123]: "03"
+        - generic [ref=e124]: পেমেন্ট বাকি
+      - generic [ref=e125]:
+        - generic [ref=e127]: 
+        - generic [ref=e128]: Verified Payments
+        - generic [ref=e129]: "12"
+        - generic [ref=e130]: পেমেন্ট সম্পন্ন
+      - generic [ref=e131]:
+        - generic [ref=e133]: 
+        - generic [ref=e134]: Support Tickets
+        - generic [ref=e135]: "02"
+        - generic [ref=e136]: ওপেন টিকেট
+      - generic [ref=e137]:
+        - generic [ref=e139]: 
+        - generic [ref=e140]: Maals / Credits
+        - generic [ref=e141]: ৳1,250
+        - generic [ref=e142]: ব্যালেন্স
+    - generic [ref=e143]:
+      - generic [ref=e144]: Quick Actions
+      - generic [ref=e145]:
+        - generic [ref=e146] [cursor=pointer]:
+          - generic [ref=e148]: 
+          - generic [ref=e149]: Create Content
+          - generic [ref=e150]: AI দিয়ে কন্টেন্ট বানান
+        - generic [ref=e151] [cursor=pointer]:
+          - generic [ref=e153]: 
+          - generic [ref=e154]: Request Service
+          - generic [ref=e155]: কাস্টম সার্ভিস নিন
+        - generic [ref=e156] [cursor=pointer]:
+          - generic [ref=e158]: 
+          - generic [ref=e159]: Browse Products
+          - generic [ref=e160]: মার্কেটপ্লেস দেখুন
+        - generic [ref=e161] [cursor=pointer]:
+          - generic [ref=e163]: 
+          - generic [ref=e164]: Submit Payment Proof
+          - generic [ref=e165]: পেমেন্ট ট্রেক জমা দিন
+    - generic [ref=e166]:
+      - generic [ref=e167]:
+        - generic [ref=e168]: Recent Activity
+        - generic [ref=e170] [cursor=pointer]: View All
+      - generic [ref=e171]:
+        - generic [ref=e172] [cursor=pointer]:
+          - generic [ref=e174]: 
+          - generic [ref=e175]:
+            - generic [ref=e176]: Payment Verified
+            - generic [ref=e177]: AI Growth Blueprint — ৳999
+            - generic [ref=e178]: ২ ঘন্টা আগে
+          - generic [ref=e180]: Verified
+        - generic [ref=e181] [cursor=pointer]:
+          - generic [ref=e183]: 
+          - generic [ref=e184]:
+            - generic [ref=e185]: New Request Created
+            - generic [ref=e186]: Facebook Marketing Setup
+            - generic [ref=e187]: ৫ ঘন্টা আগে
+          - generic [ref=e189]: New
+        - generic [ref=e190] [cursor=pointer]:
+          - generic [ref=e192]: 
+          - generic [ref=e193]:
+            - generic [ref=e194]: Payment Pending
+            - generic [ref=e195]: Messenger Sales Pack — ৳499
+            - generic [ref=e196]: গতকাল
+          - generic [ref=e198]: Pending
+        - generic [ref=e199] [cursor=pointer]:
+          - generic [ref=e201]: 
+          - generic [ref=e202]:
+            - generic [ref=e203]: Marketplace Order
+            - generic [ref=e204]: Landing Page Copy Pack
+            - generic [ref=e205]: ২ দিন আগে
+          - generic [ref=e207]: Delivered
+  - tablist [ref=e210]:
+    - tab "  Home" [selected] [ref=e212] [cursor=pointer]:
+      - generic [ref=e213]:
+        - generic [ref=e215]: 
+        - generic [ref=e217]: 
+      - generic [ref=e218]: Home
+    - tab "  Requests" [ref=e220] [cursor=pointer]:
+      - generic [ref=e221]:
+        - generic [ref=e223]: 
+        - generic [ref=e225]: 
+      - generic [ref=e226]: Requests
+    - tab " " [ref=e228] [cursor=pointer]:
+      - generic [ref=e229]:
+        - generic [ref=e232]: 
+        - generic [ref=e235]: 
+    - tab "  Marketplace" [ref=e237] [cursor=pointer]:
+      - generic [ref=e238]:
+        - generic [ref=e240]: 
+        - generic [ref=e242]: 
+      - generic [ref=e243]: Marketplace
+    - tab "  Profile" [ref=e245] [cursor=pointer]:
+      - generic [ref=e246]:
+        - generic [ref=e248]: 
+        - generic [ref=e250]: 
+      - generic [ref=e251]: Profile

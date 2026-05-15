@@ -1,0 +1,490 @@
+- generic [ref=e321]:
+  - generic [ref=e322]:
+    - generic [ref=e323]: AI Launch Studio
+    - generic [ref=e324]: Free-first AI provider system, 40-model catalog, and Bangla/Banglish business output.
+  - generic [ref=e325]:
+    - generic [ref=e326]: 
+    - generic [ref=e327]: Production path uses Supabase Edge Function or safe mock fallback. No secret key is exposed in the client.
+  - generic [ref=e328]:
+    - generic [ref=e329]:
+      - generic [ref=e330]:
+        - generic [ref=e331]: Provider Status
+        - generic [ref=e332]: Connected / not connected view
+      - generic [ref=e334] [cursor=pointer]: View all
+    - generic [ref=e336]:
+      - generic [ref=e337]:
+        - generic [ref=e338]:
+          - generic [ref=e339]: DhandaBuzz Mock
+          - generic [ref=e341]: Not connected
+        - generic [ref=e342]: Mock / Offline
+        - generic [ref=e343]: Always available. Keeps the app usable without keys.
+      - generic [ref=e344]:
+        - generic [ref=e345]:
+          - generic [ref=e346]: Supabase Edge AI
+          - generic [ref=e348]: Not connected
+        - generic [ref=e349]: Server AI
+        - generic [ref=e350]: Set EXPO_PUBLIC_USE_EDGE_AI and EXPO_PUBLIC_AI_EDGE_FUNCTION_URL.
+      - generic [ref=e351]:
+        - generic [ref=e352]:
+          - generic [ref=e353]: Gemini
+          - generic [ref=e355]: Not connected
+        - generic [ref=e356]: Gemini
+        - generic [ref=e357]: Fast free-tier option for text and planning. Need GEMINI_API_KEY
+      - generic [ref=e358]:
+        - generic [ref=e359]:
+          - generic [ref=e360]: Groq
+          - generic [ref=e362]: Not connected
+        - generic [ref=e363]: Groq
+        - generic [ref=e364]: Very fast inference path for text tasks. Need GROQ_API_KEY
+      - generic [ref=e365]:
+        - generic [ref=e366]:
+          - generic [ref=e367]: OpenRouter
+          - generic [ref=e369]: Not connected
+        - generic [ref=e370]: OpenRouter
+        - generic [ref=e371]: Useful for free-first model routing. Need OPENROUTER_API_KEY
+      - generic [ref=e372]:
+        - generic [ref=e373]:
+          - generic [ref=e374]: Hugging Face
+          - generic [ref=e376]: Not connected
+        - generic [ref=e377]: Hugging Face
+        - generic [ref=e378]: Great for open models and experimental adapters. Need HUGGINGFACE_API_KEY
+      - generic [ref=e379]:
+        - generic [ref=e380]:
+          - generic [ref=e381]: Cloudflare Workers AI
+          - generic [ref=e383]: Not connected
+        - generic [ref=e384]: Workers AI
+        - generic [ref=e385]: Low-friction server-side inference path. Need CLOUDFLARE_ACCOUNT_ID, CLOUDFLARE_API_TOKEN
+      - generic [ref=e386]:
+        - generic [ref=e387]:
+          - generic [ref=e388]: OpenAI
+          - generic [ref=e390]: Not connected
+        - generic [ref=e391]: OpenAI
+        - generic [ref=e392]: Paid fallback only. Never expose the key to client. Need OPENAI_API_KEY
+      - generic [ref=e393]:
+        - generic [ref=e394]:
+          - generic [ref=e395]: Pollinations
+          - generic [ref=e397]: Not connected
+        - generic [ref=e398]: Pollinations
+        - generic [ref=e399]: Image-first adapter placeholder for quick creative tasks. Need POLLINATIONS_ENABLED
+  - generic [ref=e400]:
+    - generic [ref=e402]:
+      - generic [ref=e403]: AI Tool Hub
+      - generic [ref=e404]: Choose a tool and generate a premium result.
+    - generic [ref=e406]:
+      - generic [ref=e408] [cursor=pointer]: All
+      - generic [ref=e410] [cursor=pointer]: Business Tools
+      - generic [ref=e412] [cursor=pointer]: Marketing Tools
+      - generic [ref=e414] [cursor=pointer]: Design/Image Tools
+      - generic [ref=e416] [cursor=pointer]: Video Tools
+      - generic [ref=e418] [cursor=pointer]: Audio Tools
+      - generic [ref=e420] [cursor=pointer]: Development Tools
+      - generic [ref=e422] [cursor=pointer]: CRM Tools
+    - generic [ref=e423]:
+      - generic [ref=e424] [cursor=pointer]:
+        - generic [ref=e426]:
+          - generic [ref=e428]: 
+          - generic [ref=e429]:
+            - generic [ref=e430]: Business Idea Generator
+            - generic [ref=e431]: Business Tools
+        - generic [ref=e432]: Find a Bangladesh-ready business idea
+      - generic [ref=e433] [cursor=pointer]:
+        - generic [ref=e435]:
+          - generic [ref=e437]: 
+          - generic [ref=e438]:
+            - generic [ref=e439]: Business Name Generator
+            - generic [ref=e440]: Business Tools
+        - generic [ref=e441]: Generate brandable names
+      - generic [ref=e442] [cursor=pointer]:
+        - generic [ref=e444]:
+          - generic [ref=e446]: 
+          - generic [ref=e447]:
+            - generic [ref=e448]: Tagline Generator
+            - generic [ref=e449]: Business Tools
+        - generic [ref=e450]: Write memorable taglines
+      - generic [ref=e451] [cursor=pointer]:
+        - generic [ref=e453]:
+          - generic [ref=e455]: 
+          - generic [ref=e456]:
+            - generic [ref=e457]: Business Bio Generator
+            - generic [ref=e458]: Business Tools
+        - generic [ref=e459]: Write page or profile bios
+      - generic [ref=e460] [cursor=pointer]:
+        - generic [ref=e462]:
+          - generic [ref=e464]: 
+          - generic [ref=e465]:
+            - generic [ref=e466]: Offer Generator
+            - generic [ref=e467]: Business Tools
+        - generic [ref=e468]: Create irresistible offers
+      - generic [ref=e469] [cursor=pointer]:
+        - generic [ref=e471]:
+          - generic [ref=e473]: 
+          - generic [ref=e474]:
+            - generic [ref=e475]: Business Plan Generator
+            - generic [ref=e476]: Business Tools
+        - generic [ref=e477]: Create simple business plans
+      - generic [ref=e478] [cursor=pointer]:
+        - generic [ref=e480]:
+          - generic [ref=e482]: 
+          - generic [ref=e483]:
+            - generic [ref=e484]: Pitch Generator
+            - generic [ref=e485]: Business Tools
+        - generic [ref=e486]: Investor or client pitch
+      - generic [ref=e487] [cursor=pointer]:
+        - generic [ref=e489]:
+          - generic [ref=e491]: 
+          - generic [ref=e492]:
+            - generic [ref=e493]: Facebook Post Generator
+            - generic [ref=e494]: Marketing Tools
+        - generic [ref=e495]: Generate posts for Facebook
+      - generic [ref=e496] [cursor=pointer]:
+        - generic [ref=e498]:
+          - generic [ref=e500]: 
+          - generic [ref=e501]:
+            - generic [ref=e502]: Ad Copy Generator
+            - generic [ref=e503]: Marketing Tools
+        - generic [ref=e504]: Write ad copy variations
+      - generic [ref=e505] [cursor=pointer]:
+        - generic [ref=e507]:
+          - generic [ref=e509]: 
+          - generic [ref=e510]:
+            - generic [ref=e511]: Ad Hook Generator
+            - generic [ref=e512]: Marketing Tools
+        - generic [ref=e513]: Scroll-stopping hooks
+      - generic [ref=e514] [cursor=pointer]:
+        - generic [ref=e516]:
+          - generic [ref=e518]: 
+          - generic [ref=e519]:
+            - generic [ref=e520]: Lead Generation Plan
+            - generic [ref=e521]: Marketing Tools
+        - generic [ref=e522]: Lead gen strategy
+      - generic [ref=e523] [cursor=pointer]:
+        - generic [ref=e525]:
+          - generic [ref=e527]: 
+          - generic [ref=e528]:
+            - generic [ref=e529]: Content Calendar Generator
+            - generic [ref=e530]: Marketing Tools
+        - generic [ref=e531]: Plan 30 days of content
+      - generic [ref=e532] [cursor=pointer]:
+        - generic [ref=e534]:
+          - generic [ref=e536]: 
+          - generic [ref=e537]:
+            - generic [ref=e538]: Campaign Planner
+            - generic [ref=e539]: Marketing Tools
+        - generic [ref=e540]: Plan campaign structure
+      - generic [ref=e541] [cursor=pointer]:
+        - generic [ref=e543]:
+          - generic [ref=e545]: 
+          - generic [ref=e546]:
+            - generic [ref=e547]: Audience Research Generator
+            - generic [ref=e548]: Marketing Tools
+        - generic [ref=e549]: Understand target audience
+      - generic [ref=e550] [cursor=pointer]:
+        - generic [ref=e552]:
+          - generic [ref=e554]: 
+          - generic [ref=e555]:
+            - generic [ref=e556]: Competitor Analysis Generator
+            - generic [ref=e557]: Marketing Tools
+        - generic [ref=e558]: Compare competitors
+      - generic [ref=e559] [cursor=pointer]:
+        - generic [ref=e561]:
+          - generic [ref=e563]: 
+          - generic [ref=e564]:
+            - generic [ref=e565]: Messenger Sales Script
+            - generic [ref=e566]: Marketing Tools
+        - generic [ref=e567]: Closing scripts for messenger
+      - generic [ref=e568] [cursor=pointer]:
+        - generic [ref=e570]:
+          - generic [ref=e572]: 
+          - generic [ref=e573]:
+            - generic [ref=e574]: Logo Prompt Generator
+            - generic [ref=e575]: Design/Image Tools
+        - generic [ref=e576]: Prompt for logo generation
+      - generic [ref=e577] [cursor=pointer]:
+        - generic [ref=e579]:
+          - generic [ref=e581]: 
+          - generic [ref=e582]:
+            - generic [ref=e583]: Product Image Prompt
+            - generic [ref=e584]: Design/Image Tools
+        - generic [ref=e585]: Prompt for product renders
+      - generic [ref=e586] [cursor=pointer]:
+        - generic [ref=e588]:
+          - generic [ref=e590]: 
+          - generic [ref=e591]:
+            - generic [ref=e592]: Ad Creative Prompt
+            - generic [ref=e593]: Design/Image Tools
+        - generic [ref=e594]: Prompt for ad creatives
+      - generic [ref=e595] [cursor=pointer]:
+        - generic [ref=e597]:
+          - generic [ref=e599]: 
+          - generic [ref=e600]:
+            - generic [ref=e601]: Banner Prompt Generator
+            - generic [ref=e602]: Design/Image Tools
+        - generic [ref=e603]: Prompt for banners
+      - generic [ref=e604] [cursor=pointer]:
+        - generic [ref=e606]:
+          - generic [ref=e608]: 
+          - generic [ref=e609]:
+            - generic [ref=e610]: Poster Prompt Generator
+            - generic [ref=e611]: Design/Image Tools
+        - generic [ref=e612]: Prompt for posters
+      - generic [ref=e613] [cursor=pointer]:
+        - generic [ref=e615]:
+          - generic [ref=e617]: 
+          - generic [ref=e618]:
+            - generic [ref=e619]: Pollinations Image Generator
+            - generic [ref=e620]: Design/Image Tools
+        - generic [ref=e621]: Free-first image adapter
+      - generic [ref=e622] [cursor=pointer]:
+        - generic [ref=e624]:
+          - generic [ref=e626]: 
+          - generic [ref=e627]:
+            - generic [ref=e628]: Reel Script Generator
+            - generic [ref=e629]: Video Tools
+        - generic [ref=e630]: Short video script
+      - generic [ref=e631] [cursor=pointer]:
+        - generic [ref=e633]:
+          - generic [ref=e635]: 
+          - generic [ref=e636]:
+            - generic [ref=e637]: Video Ad Script
+            - generic [ref=e638]: Video Tools
+        - generic [ref=e639]: Video ad script
+      - generic [ref=e640] [cursor=pointer]:
+        - generic [ref=e642]:
+          - generic [ref=e644]: 
+          - generic [ref=e645]:
+            - generic [ref=e646]: Storyboard Generator
+            - generic [ref=e647]: Video Tools
+        - generic [ref=e648]: Storyboard outline
+      - generic [ref=e649] [cursor=pointer]:
+        - generic [ref=e651]:
+          - generic [ref=e653]: "?"
+          - generic [ref=e654]:
+            - generic [ref=e655]: Product Video Plan
+            - generic [ref=e656]: Video Tools
+        - generic [ref=e657]: Product video concept
+      - generic [ref=e658] [cursor=pointer]:
+        - generic [ref=e660]:
+          - generic [ref=e662]: 
+          - generic [ref=e663]:
+            - generic [ref=e664]: Voiceover Script
+            - generic [ref=e665]: Audio Tools
+        - generic [ref=e666]: Voiceover copy
+      - generic [ref=e667] [cursor=pointer]:
+        - generic [ref=e669]:
+          - generic [ref=e671]: 
+          - generic [ref=e672]:
+            - generic [ref=e673]: Audio Ad Script
+            - generic [ref=e674]: Audio Tools
+        - generic [ref=e675]: Radio / audio ad
+      - generic [ref=e676] [cursor=pointer]:
+        - generic [ref=e678]:
+          - generic [ref=e680]: 
+          - generic [ref=e681]:
+            - generic [ref=e682]: Podcast Intro Script
+            - generic [ref=e683]: Audio Tools
+        - generic [ref=e684]: Podcast opening script
+      - generic [ref=e685] [cursor=pointer]:
+        - generic [ref=e687]:
+          - generic [ref=e689]: 
+          - generic [ref=e690]:
+            - generic [ref=e691]: Customer Call Script
+            - generic [ref=e692]: Audio Tools
+        - generic [ref=e693]: Sales call script
+      - generic [ref=e694] [cursor=pointer]:
+        - generic [ref=e696]:
+          - generic [ref=e698]: 
+          - generic [ref=e699]:
+            - generic [ref=e700]: Website Brief Generator
+            - generic [ref=e701]: Development Tools
+        - generic [ref=e702]: Create website briefs
+      - generic [ref=e703] [cursor=pointer]:
+        - generic [ref=e705]:
+          - generic [ref=e707]: 
+          - generic [ref=e708]:
+            - generic [ref=e709]: Landing Page Structure
+            - generic [ref=e710]: Development Tools
+        - generic [ref=e711]: Landing page blueprint
+      - generic [ref=e712] [cursor=pointer]:
+        - generic [ref=e714]:
+          - generic [ref=e716]: 
+          - generic [ref=e717]:
+            - generic [ref=e718]: Web App Requirement
+            - generic [ref=e719]: Development Tools
+        - generic [ref=e720]: Web app spec
+      - generic [ref=e721] [cursor=pointer]:
+        - generic [ref=e723]:
+          - generic [ref=e725]: 
+          - generic [ref=e726]:
+            - generic [ref=e727]: Mobile App Requirement
+            - generic [ref=e728]: Development Tools
+        - generic [ref=e729]: Mobile app spec
+      - generic [ref=e730] [cursor=pointer]:
+        - generic [ref=e732]:
+          - generic [ref=e734]: 
+          - generic [ref=e735]:
+            - generic [ref=e736]: Ecommerce Store Planner
+            - generic [ref=e737]: Development Tools
+        - generic [ref=e738]: Store build plan
+      - generic [ref=e739] [cursor=pointer]:
+        - generic [ref=e741]:
+          - generic [ref=e743]: 
+          - generic [ref=e744]:
+            - generic [ref=e745]: Feature List Generator
+            - generic [ref=e746]: Development Tools
+        - generic [ref=e747]: Prioritized features
+      - generic [ref=e748] [cursor=pointer]:
+        - generic [ref=e750]:
+          - generic [ref=e752]: 
+          - generic [ref=e753]:
+            - generic [ref=e754]: Tech Stack Recommendation
+            - generic [ref=e755]: Development Tools
+        - generic [ref=e756]: Suggest tech stack
+      - generic [ref=e757] [cursor=pointer]:
+        - generic [ref=e759]:
+          - generic [ref=e761]: 
+          - generic [ref=e762]:
+            - generic [ref=e763]: Developer Handoff
+            - generic [ref=e764]: Development Tools
+        - generic [ref=e765]: Developer handoff doc
+      - generic [ref=e766] [cursor=pointer]:
+        - generic [ref=e768]:
+          - generic [ref=e770]: 
+          - generic [ref=e771]:
+            - generic [ref=e772]: Lead Follow-up Message
+            - generic [ref=e773]: CRM Tools
+        - generic [ref=e774]: Follow-up DM or SMS
+      - generic [ref=e775] [cursor=pointer]:
+        - generic [ref=e777]:
+          - generic [ref=e779]: 
+          - generic [ref=e780]:
+            - generic [ref=e781]: Sales Reply Generator
+            - generic [ref=e782]: CRM Tools
+        - generic [ref=e783]: Reply to sales questions
+      - generic [ref=e784] [cursor=pointer]:
+        - generic [ref=e786]:
+          - generic [ref=e788]: 
+          - generic [ref=e789]:
+            - generic [ref=e790]: Lead Scoring AI
+            - generic [ref=e791]: CRM Tools
+        - generic [ref=e792]: Score lead quality
+      - generic [ref=e793] [cursor=pointer]:
+        - generic [ref=e795]:
+          - generic [ref=e797]: 
+          - generic [ref=e798]:
+            - generic [ref=e799]: Customer Note Summarizer
+            - generic [ref=e800]: CRM Tools
+        - generic [ref=e801]: Summarize customer notes
+      - generic [ref=e802] [cursor=pointer]:
+        - generic [ref=e804]:
+          - generic [ref=e806]: 
+          - generic [ref=e807]:
+            - generic [ref=e808]: Proposal Message
+            - generic [ref=e809]: CRM Tools
+        - generic [ref=e810]: Write proposal messages
+      - generic [ref=e811] [cursor=pointer]:
+        - generic [ref=e813]:
+          - generic [ref=e815]: 
+          - generic [ref=e816]:
+            - generic [ref=e817]: Objection Reply Generator
+            - generic [ref=e818]: CRM Tools
+        - generic [ref=e819]: Reply to objections
+  - generic [ref=e820]:
+    - generic [ref=e822]:
+      - generic [ref=e823]: Business Idea Generator
+      - generic [ref=e824]: "Generate 5 business ideas for {input}. Include target customer, offer, and quick launch angle."
+    - generic [ref=e825]:
+      - generic [ref=e827]: Business Tools
+      - generic [ref=e829]: Business Idea Pack
+    - generic [ref=e830]:
+      - textbox "Tool subject / request" [ref=e831]: Premium Facebook campaign
+      - textbox "Business type" [ref=e832]: E-commerce Store
+      - textbox "Target audience" [ref=e833]: Bangladesh Facebook buyers
+      - textbox "Product / service" [ref=e834]: Skincare products
+      - textbox "Goal" [ref=e835]: Get leads and sales
+      - textbox "Tone" [ref=e836]: Luxury trust-based
+      - generic [ref=e837]:
+        - generic [ref=e839] [cursor=pointer]: Bangla
+        - generic [ref=e841] [cursor=pointer]: Banglish
+        - generic [ref=e843] [cursor=pointer]: English
+      - generic [ref=e844] [cursor=pointer]:
+        - generic [ref=e845]: 
+        - generic [ref=e846]: Generate AI Output
+  - generic [ref=e848]:
+    - generic [ref=e849]: No output yet
+    - generic [ref=e850]: Select a tool and generate a premium business output.
+    - generic [ref=e852] [cursor=pointer]: Use Selected Tool
+  - generic [ref=e853]:
+    - generic [ref=e854]:
+      - generic [ref=e855]:
+        - generic [ref=e856]: AI Models
+        - generic [ref=e857]: 39 models in the catalog
+      - generic [ref=e859] [cursor=pointer]: Provider Status
+    - generic [ref=e861]:
+      - generic [ref=e862]:
+        - generic [ref=e863]: Llama 3.3 70B Versatile
+        - generic [ref=e864]: groq · chat
+        - generic [ref=e865]: Strong free-first text model
+      - generic [ref=e866]:
+        - generic [ref=e867]: Llama 3.1 8B Instant
+        - generic [ref=e868]: groq · chat
+        - generic [ref=e869]: Very fast text generation
+      - generic [ref=e870]:
+        - generic [ref=e871]: Llama 3.2 11B Vision
+        - generic [ref=e872]: groq · vision
+        - generic [ref=e873]: Vision plus text
+      - generic [ref=e874]:
+        - generic [ref=e875]: Mixtral 8x7B
+        - generic [ref=e876]: groq · chat
+        - generic [ref=e877]: Mixture of experts routing
+      - generic [ref=e878]:
+        - generic [ref=e879]: Gemma 2 9B
+        - generic [ref=e880]: groq · chat
+        - generic [ref=e881]: Compact open model
+      - generic [ref=e882]:
+        - generic [ref=e883]: Llama 3.2 90B Vision
+        - generic [ref=e884]: groq · vision
+        - generic [ref=e885]: High-capacity vision model
+      - generic [ref=e886]:
+        - generic [ref=e887]: Gemini 2.0 Flash
+        - generic [ref=e888]: gemini · chat
+        - generic [ref=e889]: Fast Gemini text model
+      - generic [ref=e890]:
+        - generic [ref=e891]: Gemini 1.5 Flash 8B
+        - generic [ref=e892]: gemini · chat
+        - generic [ref=e893]: Lightweight text model
+      - generic [ref=e894]:
+        - generic [ref=e895]: Gemini 1.5 Pro
+        - generic [ref=e896]: gemini · chat
+        - generic [ref=e897]: Large context planning model
+      - generic [ref=e898]:
+        - generic [ref=e899]: Gemini 2.5 Flash
+        - generic [ref=e900]: gemini · chat
+        - generic [ref=e901]: Updated fast Gemini model
+  - generic [ref=e902]:
+    - generic [ref=e904]:
+      - generic [ref=e905]: Quick Actions
+      - generic [ref=e906]: "Saved generations: 0 · refresh 0"
+    - generic [ref=e907]:
+      - generic [ref=e908] [cursor=pointer]:
+        - generic [ref=e910]: 
+        - generic [ref=e911]: CRM Center
+        - generic [ref=e912]: Customer follow-up center
+      - generic [ref=e913] [cursor=pointer]:
+        - generic [ref=e915]: 
+        - generic [ref=e916]: Marketing Department
+        - generic [ref=e917]: Full growth service desk
+      - generic [ref=e918] [cursor=pointer]:
+        - generic [ref=e920]: 
+        - generic [ref=e921]: Development Department
+        - generic [ref=e922]: Software solution desk
+      - generic [ref=e923] [cursor=pointer]:
+        - generic [ref=e925]: 
+        - generic [ref=e926]: Provider Status
+        - generic [ref=e927]: Model and fallback health
+  - generic [ref=e928]:
+    - generic [ref=e930]:
+      - generic [ref=e931]: Recent History
+      - generic [ref=e932]: Stored locally and optionally in Supabase
+    - generic [ref=e934]:
+      - generic [ref=e935]: No history yet
+      - generic [ref=e936]: Run one AI generation and it will appear here.

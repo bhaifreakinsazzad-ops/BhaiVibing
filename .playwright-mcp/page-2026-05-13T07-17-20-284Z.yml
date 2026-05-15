@@ -1,0 +1,29 @@
+- generic [ref=e19]:
+  - generic [ref=e20]:
+    - generic [ref=e22] [cursor=pointer]: 
+    - generic [ref=e23]: Admin · Light
+  - generic [ref=e25]:
+    - generic [ref=e27] [cursor=pointer]: Payments
+    - generic [ref=e29] [cursor=pointer]: Requests
+    - generic [ref=e31] [cursor=pointer]: Listings
+    - generic [ref=e33] [cursor=pointer]: Support
+  - generic [ref=e80]:
+    - generic [ref=e81]:
+      - generic [ref=e82]:
+        - generic [ref=e83]: Facebook Marketing & Content
+        - generic [ref=e84]: GlowMart BD · ৳5,000 - ৳10,000
+        - generic [ref=e85]: "Contact: 01700000000 / qauser@example.com · Deadline: 15 June 2025"
+      - generic [ref=e87]: Paid / Active
+    - generic [ref=e88]:
+      - generic [ref=e89]: Update Request Status
+      - generic [ref=e90] [cursor=pointer]:
+        - generic [ref=e91]: Paid / Active
+        - generic [ref=e92]: 
+    - textbox "Admin note লিখুন" [ref=e93]: Duplicate proof - rejected in QA.
+    - generic [ref=e94]:
+      - generic [ref=e95] [cursor=pointer]:
+        - generic [ref=e96]: 
+        - generic [ref=e97]: Update Status
+      - generic [ref=e98] [cursor=pointer]:
+        - generic [ref=e99]: 
+        - generic [ref=e100]: Mark Paid/Active

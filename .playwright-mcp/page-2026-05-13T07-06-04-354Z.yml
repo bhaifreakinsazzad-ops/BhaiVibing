@@ -1,0 +1,12 @@
+- generic [ref=e247]:
+  - generic [ref=e319]: 
+  - generic [ref=e250]: Payment Proof Submitted
+  - generic [ref=e320]: আপনার payment proof submit হয়েছে। আমাদের team verify করে dashboard status update করবে।
+  - generic [ref=e321]:
+    - generic [ref=e322]: Reference
+    - generic [ref=e323]: PAY-MP3PU4RJ-HZ52
+  - generic [ref=e324]:
+    - generic [ref=e325]: 
+    - generic [ref=e326]: Payment Verification Pending
+  - generic [ref=e328] [cursor=pointer]: Go to Dashboard
+  - generic [ref=e330] [cursor=pointer]: View Payment History

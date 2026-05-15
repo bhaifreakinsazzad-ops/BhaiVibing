@@ -1,0 +1,559 @@
+- generic [ref=e11]:
+  - generic [ref=e12]:
+    - generic [ref=e13]: Departments
+    - generic [ref=e14]: Digital Marketing & Development departments with AI generate and expert request paths.
+  - generic [ref=e15]:
+    - generic [ref=e17]:
+      - generic [ref=e18]: Choose Department
+      - generic [ref=e19]: Tap a department or open a specific service.
+    - generic [ref=e20]:
+      - generic [ref=e21] [cursor=pointer]:
+        - generic [ref=e23]: Digital Marketing
+        - generic [ref=e24]: Content, ads, growth, funnels
+      - generic [ref=e25] [cursor=pointer]:
+        - generic [ref=e27]: Development
+        - generic [ref=e28]: Web, mobile, software, APIs
+  - generic [ref=e30]:
+    - generic [ref=e31]: All Services
+    - generic [ref=e32]: Each service includes AI output + human expert request.
+  - generic [ref=e33]:
+    - generic [ref=e34]:
+      - generic [ref=e35]: Social Media Marketing
+      - generic [ref=e36]: "Bangladesh-first social growth and posting system. Deliverables: Strategy • Content calendar • Reporting"
+      - generic [ref=e37]:
+        - generic [ref=e38]: ৳15,000+
+        - generic [ref=e39]: 7-14 days
+      - generic [ref=e40]:
+        - generic [ref=e42] [cursor=pointer]: AI Generate
+        - generic [ref=e44] [cursor=pointer]: Request Expert
+    - generic [ref=e45]:
+      - generic [ref=e46]: Social Media Management
+      - generic [ref=e47]: "Daily posting, replies, and growth execution. Deliverables: Posting • Inbox support • Growth plan"
+      - generic [ref=e48]:
+        - generic [ref=e49]: ৳12,000+
+        - generic [ref=e50]: 7 days setup
+      - generic [ref=e51]:
+        - generic [ref=e53] [cursor=pointer]: AI Generate
+        - generic [ref=e55] [cursor=pointer]: Request Expert
+    - generic [ref=e56]:
+      - generic [ref=e57]: Facebook Page Management
+      - generic [ref=e58]: "Page setup, posting, moderation and lead capture. Deliverables: Page audit • Post templates • Moderation guide"
+      - generic [ref=e59]:
+        - generic [ref=e60]: ৳10,000+
+        - generic [ref=e61]: 5-7 days
+      - generic [ref=e62]:
+        - generic [ref=e64] [cursor=pointer]: AI Generate
+        - generic [ref=e66] [cursor=pointer]: Request Expert
+    - generic [ref=e67]:
+      - generic [ref=e68]: Instagram Management
+      - generic [ref=e69]: "Instagram content and growth system. Deliverables: Bio • Posts • Stories"
+      - generic [ref=e70]:
+        - generic [ref=e71]: ৳10,000+
+        - generic [ref=e72]: 5-7 days
+      - generic [ref=e73]:
+        - generic [ref=e75] [cursor=pointer]: AI Generate
+        - generic [ref=e77] [cursor=pointer]: Request Expert
+    - generic [ref=e78]:
+      - generic [ref=e79]: TikTok Content Strategy
+      - generic [ref=e80]: "TikTok hooks, scripts and trend planning. Deliverables: Hooks • Scripts • Trend list"
+      - generic [ref=e81]:
+        - generic [ref=e82]: ৳12,000+
+        - generic [ref=e83]: 7 days
+      - generic [ref=e84]:
+        - generic [ref=e86] [cursor=pointer]: AI Generate
+        - generic [ref=e88] [cursor=pointer]: Request Expert
+    - generic [ref=e89]:
+      - generic [ref=e90]: YouTube Channel Strategy
+      - generic [ref=e91]: "Channel, content and subscriber growth plan. Deliverables: Channel audit • Content pillars • Upload plan"
+      - generic [ref=e92]:
+        - generic [ref=e93]: ৳15,000+
+        - generic [ref=e94]: 7-10 days
+      - generic [ref=e95]:
+        - generic [ref=e97] [cursor=pointer]: AI Generate
+        - generic [ref=e99] [cursor=pointer]: Request Expert
+    - generic [ref=e100]:
+      - generic [ref=e101]: Meta Ads Campaign
+      - generic [ref=e102]: "Conversion-focused Meta ad setup. Deliverables: Campaign structure • Copy • Creative brief"
+      - generic [ref=e103]:
+        - generic [ref=e104]: ৳18,000+
+        - generic [ref=e105]: 5 days
+      - generic [ref=e106]:
+        - generic [ref=e108] [cursor=pointer]: AI Generate
+        - generic [ref=e110] [cursor=pointer]: Request Expert
+    - generic [ref=e111]:
+      - generic [ref=e112]: Facebook Lead Ads
+      - generic [ref=e113]: "Lead capture ads for local businesses. Deliverables: Lead form • Creative brief • Follow-up flow"
+      - generic [ref=e114]:
+        - generic [ref=e115]: ৳18,000+
+        - generic [ref=e116]: 5 days
+      - generic [ref=e117]:
+        - generic [ref=e119] [cursor=pointer]: AI Generate
+        - generic [ref=e121] [cursor=pointer]: Request Expert
+    - generic [ref=e122]:
+      - generic [ref=e123]: Messenger Ads
+      - generic [ref=e124]: "Conversation-starting messenger campaigns. Deliverables: Script • Audience • Ad setup"
+      - generic [ref=e125]:
+        - generic [ref=e126]: ৳15,000+
+        - generic [ref=e127]: 5 days
+      - generic [ref=e128]:
+        - generic [ref=e130] [cursor=pointer]: AI Generate
+        - generic [ref=e132] [cursor=pointer]: Request Expert
+    - generic [ref=e133]:
+      - generic [ref=e134]: WhatsApp/Messenger Sales Funnel
+      - generic [ref=e135]: "Lead-to-sale funnel for chat platforms. Deliverables: Funnel map • Replies • Automation notes"
+      - generic [ref=e136]:
+        - generic [ref=e137]: ৳22,000+
+        - generic [ref=e138]: 7 days
+      - generic [ref=e139]:
+        - generic [ref=e141] [cursor=pointer]: AI Generate
+        - generic [ref=e143] [cursor=pointer]: Request Expert
+    - generic [ref=e144]:
+      - generic [ref=e145]: Google Ads
+      - generic [ref=e146]: "Search campaigns for high intent buyers. Deliverables: Keyword set • Copy • Landing brief"
+      - generic [ref=e147]:
+        - generic [ref=e148]: ৳20,000+
+        - generic [ref=e149]: 5-7 days
+      - generic [ref=e150]:
+        - generic [ref=e152] [cursor=pointer]: AI Generate
+        - generic [ref=e154] [cursor=pointer]: Request Expert
+    - generic [ref=e155]:
+      - generic [ref=e156]: YouTube Ads
+      - generic [ref=e157]: "Video ad strategy and placement plan. Deliverables: Hook • Targeting • CTA"
+      - generic [ref=e158]:
+        - generic [ref=e159]: ৳18,000+
+        - generic [ref=e160]: 7 days
+      - generic [ref=e161]:
+        - generic [ref=e163] [cursor=pointer]: AI Generate
+        - generic [ref=e165] [cursor=pointer]: Request Expert
+    - generic [ref=e166]:
+      - generic [ref=e167]: TikTok Ads
+      - generic [ref=e168]: "Short-form performance ad campaigns. Deliverables: Creative angle • Copy • Budget plan"
+      - generic [ref=e169]:
+        - generic [ref=e170]: ৳18,000+
+        - generic [ref=e171]: 7 days
+      - generic [ref=e172]:
+        - generic [ref=e174] [cursor=pointer]: AI Generate
+        - generic [ref=e176] [cursor=pointer]: Request Expert
+    - generic [ref=e177]:
+      - generic [ref=e178]: Retargeting Campaign
+      - generic [ref=e179]: "Win back warm traffic and abandoned leads. Deliverables: Audience map • Offer • Creative brief"
+      - generic [ref=e180]:
+        - generic [ref=e181]: ৳16,000+
+        - generic [ref=e182]: 5 days
+      - generic [ref=e183]:
+        - generic [ref=e185] [cursor=pointer]: AI Generate
+        - generic [ref=e187] [cursor=pointer]: Request Expert
+    - generic [ref=e188]:
+      - generic [ref=e189]: Lead Generation Campaign
+      - generic [ref=e190]: "Lead generation engine for Bangladesh businesses. Deliverables: Audience • Lead magnet • Follow-up plan"
+      - generic [ref=e191]:
+        - generic [ref=e192]: ৳20,000+
+        - generic [ref=e193]: 7 days
+      - generic [ref=e194]:
+        - generic [ref=e196] [cursor=pointer]: AI Generate
+        - generic [ref=e198] [cursor=pointer]: Request Expert
+    - generic [ref=e199]:
+      - generic [ref=e200]: Local Business Promotion
+      - generic [ref=e201]: "Local reach and offline-to-online setup. Deliverables: Local targeting • Community plan • Offer"
+      - generic [ref=e202]:
+        - generic [ref=e203]: ৳12,000+
+        - generic [ref=e204]: 4-7 days
+      - generic [ref=e205]:
+        - generic [ref=e207] [cursor=pointer]: AI Generate
+        - generic [ref=e209] [cursor=pointer]: Request Expert
+    - generic [ref=e210]:
+      - generic [ref=e211]: Ecommerce Sales Campaign
+      - generic [ref=e212]: "Sales campaign for product brands. Deliverables: Ad set • Offer • Creative plan"
+      - generic [ref=e213]:
+        - generic [ref=e214]: ৳22,000+
+        - generic [ref=e215]: 7 days
+      - generic [ref=e216]:
+        - generic [ref=e218] [cursor=pointer]: AI Generate
+        - generic [ref=e220] [cursor=pointer]: Request Expert
+    - generic [ref=e221]:
+      - generic [ref=e222]: Content Calendar
+      - generic [ref=e223]: "Monthly posting plan and themes. Deliverables: 30-day calendar • Captions • Visual ideas"
+      - generic [ref=e224]:
+        - generic [ref=e225]: ৳8,000+
+        - generic [ref=e226]: 2-3 days
+      - generic [ref=e227]:
+        - generic [ref=e229] [cursor=pointer]: AI Generate
+        - generic [ref=e231] [cursor=pointer]: Request Expert
+    - generic [ref=e232]:
+      - generic [ref=e233]: Creative Direction
+      - generic [ref=e234]: "Brand visual direction and campaign taste. Deliverables: Moodboard • Guidelines • Creative brief"
+      - generic [ref=e235]:
+        - generic [ref=e236]: ৳15,000+
+        - generic [ref=e237]: 5 days
+      - generic [ref=e238]:
+        - generic [ref=e240] [cursor=pointer]: AI Generate
+        - generic [ref=e242] [cursor=pointer]: Request Expert
+    - generic [ref=e243]:
+      - generic [ref=e244]: Ad Copywriting
+      - generic [ref=e245]: "Conversion ad copy in Bangla/Banglish. Deliverables: Hooks • Primary text • CTA"
+      - generic [ref=e246]:
+        - generic [ref=e247]: ৳7,000+
+        - generic [ref=e248]: 2 days
+      - generic [ref=e249]:
+        - generic [ref=e251] [cursor=pointer]: AI Generate
+        - generic [ref=e253] [cursor=pointer]: Request Expert
+    - generic [ref=e254]:
+      - generic [ref=e255]: Caption Writing
+      - generic [ref=e256]: "Captions that drive saves and comments. Deliverables: Captions • Hook lines • Hashtags"
+      - generic [ref=e257]:
+        - generic [ref=e258]: ৳5,000+
+        - generic [ref=e259]: 2 days
+      - generic [ref=e260]:
+        - generic [ref=e262] [cursor=pointer]: AI Generate
+        - generic [ref=e264] [cursor=pointer]: Request Expert
+    - generic [ref=e265]:
+      - generic [ref=e266]: Hashtag Strategy
+      - generic [ref=e267]: "Platform-specific hashtag planning. Deliverables: Hashtag sets • Research • Usage guide"
+      - generic [ref=e268]:
+        - generic [ref=e269]: ৳3,000+
+        - generic [ref=e270]: 1-2 days
+      - generic [ref=e271]:
+        - generic [ref=e273] [cursor=pointer]: AI Generate
+        - generic [ref=e275] [cursor=pointer]: Request Expert
+    - generic [ref=e276]:
+      - generic [ref=e277]: Influencer Campaign Planning
+      - generic [ref=e278]: "Creator collaboration plan and briefs. Deliverables: Creator list • Brief • Collab flow"
+      - generic [ref=e279]:
+        - generic [ref=e280]: ৳12,000+
+        - generic [ref=e281]: 4 days
+      - generic [ref=e282]:
+        - generic [ref=e284] [cursor=pointer]: AI Generate
+        - generic [ref=e286] [cursor=pointer]: Request Expert
+    - generic [ref=e287]:
+      - generic [ref=e288]: Brand Awareness Campaign
+      - generic [ref=e289]: "Top-of-funnel awareness and reach. Deliverables: Messaging • Creative ideas • Placement plan"
+      - generic [ref=e290]:
+        - generic [ref=e291]: ৳15,000+
+        - generic [ref=e292]: 5 days
+      - generic [ref=e293]:
+        - generic [ref=e295] [cursor=pointer]: AI Generate
+        - generic [ref=e297] [cursor=pointer]: Request Expert
+    - generic [ref=e298]:
+      - generic [ref=e299]: Conversion Campaign
+      - generic [ref=e300]: "Direct response campaign planning. Deliverables: Offer • Copy • Landing brief"
+      - generic [ref=e301]:
+        - generic [ref=e302]: ৳18,000+
+        - generic [ref=e303]: 5 days
+      - generic [ref=e304]:
+        - generic [ref=e306] [cursor=pointer]: AI Generate
+        - generic [ref=e308] [cursor=pointer]: Request Expert
+    - generic [ref=e309]:
+      - generic [ref=e310]: Landing Page Funnel Strategy
+      - generic [ref=e311]: "Funnel plan for landing page conversion. Deliverables: Page flow • CTA map • A/B ideas"
+      - generic [ref=e312]:
+        - generic [ref=e313]: ৳18,000+
+        - generic [ref=e314]: 5 days
+      - generic [ref=e315]:
+        - generic [ref=e317] [cursor=pointer]: AI Generate
+        - generic [ref=e319] [cursor=pointer]: Request Expert
+    - generic [ref=e320]:
+      - generic [ref=e321]: Marketing Audit
+      - generic [ref=e322]: "Audit your current marketing setup. Deliverables: Audit report • Fix list • Priorities"
+      - generic [ref=e323]:
+        - generic [ref=e324]: ৳10,000+
+        - generic [ref=e325]: 3 days
+      - generic [ref=e326]:
+        - generic [ref=e328] [cursor=pointer]: AI Generate
+        - generic [ref=e330] [cursor=pointer]: Request Expert
+    - generic [ref=e331]:
+      - generic [ref=e332]: Competitor Analysis
+      - generic [ref=e333]: "Market and competitor insights. Deliverables: Competitor map • Positioning notes • Opportunity gaps"
+      - generic [ref=e334]:
+        - generic [ref=e335]: ৳9,000+
+        - generic [ref=e336]: 3 days
+      - generic [ref=e337]:
+        - generic [ref=e339] [cursor=pointer]: AI Generate
+        - generic [ref=e341] [cursor=pointer]: Request Expert
+    - generic [ref=e342]:
+      - generic [ref=e343]: Offer Engineering
+      - generic [ref=e344]: "Build irresistible offers and bonuses. Deliverables: Offer stack • Pricing logic • Urgency"
+      - generic [ref=e345]:
+        - generic [ref=e346]: ৳14,000+
+        - generic [ref=e347]: 4 days
+      - generic [ref=e348]:
+        - generic [ref=e350] [cursor=pointer]: AI Generate
+        - generic [ref=e352] [cursor=pointer]: Request Expert
+    - generic [ref=e353]:
+      - generic [ref=e354]: Monthly Growth Retainer
+      - generic [ref=e355]: "Done-for-you growth retainer. Deliverables: Monthly plan • Weekly updates • Reporting"
+      - generic [ref=e356]:
+        - generic [ref=e357]: ৳35,000+
+        - generic [ref=e358]: Monthly
+      - generic [ref=e359]:
+        - generic [ref=e361] [cursor=pointer]: AI Generate
+        - generic [ref=e363] [cursor=pointer]: Request Expert
+    - generic [ref=e364]:
+      - generic [ref=e365]: Business Website Development
+      - generic [ref=e366]: "Premium business website with fast load and clear CTA. Deliverables: Home • About • Contact"
+      - generic [ref=e367]:
+        - generic [ref=e368]: ৳25,000+
+        - generic [ref=e369]: 7-14 days
+      - generic [ref=e370]:
+        - generic [ref=e372] [cursor=pointer]: AI Generate
+        - generic [ref=e374] [cursor=pointer]: Request Expert
+    - generic [ref=e375]:
+      - generic [ref=e376]: Landing Page Development
+      - generic [ref=e377]: "High-converting landing pages. Deliverables: Section map • Responsive UI • Contact CTA"
+      - generic [ref=e378]:
+        - generic [ref=e379]: ৳18,000+
+        - generic [ref=e380]: 5-7 days
+      - generic [ref=e381]:
+        - generic [ref=e383] [cursor=pointer]: AI Generate
+        - generic [ref=e385] [cursor=pointer]: Request Expert
+    - generic [ref=e386]:
+      - generic [ref=e387]: Ecommerce Store Development
+      - generic [ref=e388]: "Bangladesh-ready ecommerce system. Deliverables: Catalog • Checkout • Delivery logic"
+      - generic [ref=e389]:
+        - generic [ref=e390]: ৳40,000+
+        - generic [ref=e391]: 14-21 days
+      - generic [ref=e392]:
+        - generic [ref=e394] [cursor=pointer]: AI Generate
+        - generic [ref=e396] [cursor=pointer]: Request Expert
+    - generic [ref=e397]:
+      - generic [ref=e398]: Shopify Store Setup
+      - generic [ref=e399]: "Store setup for Shopify merchants. Deliverables: Theme setup • Products • Policies"
+      - generic [ref=e400]:
+        - generic [ref=e401]: ৳30,000+
+        - generic [ref=e402]: 7-10 days
+      - generic [ref=e403]:
+        - generic [ref=e405] [cursor=pointer]: AI Generate
+        - generic [ref=e407] [cursor=pointer]: Request Expert
+    - generic [ref=e408]:
+      - generic [ref=e409]: WooCommerce Store Setup
+      - generic [ref=e410]: "WordPress store setup and launch. Deliverables: Theme • Products • Payments"
+      - generic [ref=e411]:
+        - generic [ref=e412]: ৳28,000+
+        - generic [ref=e413]: 7-10 days
+      - generic [ref=e414]:
+        - generic [ref=e416] [cursor=pointer]: AI Generate
+        - generic [ref=e418] [cursor=pointer]: Request Expert
+    - generic [ref=e419]:
+      - generic [ref=e420]: Custom Web Application
+      - generic [ref=e421]: "Custom business web app. Deliverables: UI • API • Admin"
+      - generic [ref=e422]:
+        - generic [ref=e423]: ৳60,000+
+        - generic [ref=e424]: 2-4 weeks
+      - generic [ref=e425]:
+        - generic [ref=e427] [cursor=pointer]: AI Generate
+        - generic [ref=e429] [cursor=pointer]: Request Expert
+    - generic [ref=e430]:
+      - generic [ref=e431]: SaaS MVP Development
+      - generic [ref=e432]: "Launch-ready SaaS MVP Deliverables: Core flows • Auth • Billing"
+      - generic [ref=e433]:
+        - generic [ref=e434]: ৳90,000+
+        - generic [ref=e435]: 3-6 weeks
+      - generic [ref=e436]:
+        - generic [ref=e438] [cursor=pointer]: AI Generate
+        - generic [ref=e440] [cursor=pointer]: Request Expert
+    - generic [ref=e441]:
+      - generic [ref=e442]: Mobile App Development
+      - generic [ref=e443]: "Mobile-first product builds. Deliverables: Screens • Navigation • Store build prep"
+      - generic [ref=e444]:
+        - generic [ref=e445]: ৳70,000+
+        - generic [ref=e446]: 3-6 weeks
+      - generic [ref=e447]:
+        - generic [ref=e449] [cursor=pointer]: AI Generate
+        - generic [ref=e451] [cursor=pointer]: Request Expert
+    - generic [ref=e452]:
+      - generic [ref=e453]: Android App Development
+      - generic [ref=e454]: "Android focused native app. Deliverables: APK • Play Store prep • QA"
+      - generic [ref=e455]:
+        - generic [ref=e456]: ৳50,000+
+        - generic [ref=e457]: 3-5 weeks
+      - generic [ref=e458]:
+        - generic [ref=e460] [cursor=pointer]: AI Generate
+        - generic [ref=e462] [cursor=pointer]: Request Expert
+    - generic [ref=e463]:
+      - generic [ref=e464]: iOS App Development
+      - generic [ref=e465]: "iPhone-ready app builds. Deliverables: Screens • Build config • App Store prep"
+      - generic [ref=e466]:
+        - generic [ref=e467]: ৳60,000+
+        - generic [ref=e468]: 3-5 weeks
+      - generic [ref=e469]:
+        - generic [ref=e471] [cursor=pointer]: AI Generate
+        - generic [ref=e473] [cursor=pointer]: Request Expert
+    - generic [ref=e474]:
+      - generic [ref=e475]: Cross-platform Expo App
+      - generic [ref=e476]: "Expo / React Native delivery. Deliverables: iOS + Android • OTA-ready setup • QA"
+      - generic [ref=e477]:
+        - generic [ref=e478]: ৳65,000+
+        - generic [ref=e479]: 3-6 weeks
+      - generic [ref=e480]:
+        - generic [ref=e482] [cursor=pointer]: AI Generate
+        - generic [ref=e484] [cursor=pointer]: Request Expert
+    - generic [ref=e485]:
+      - generic [ref=e486]: Desktop Software
+      - generic [ref=e487]: "Desktop workflow tools. Deliverables: UI • Installer • Core flows"
+      - generic [ref=e488]:
+        - generic [ref=e489]: ৳60,000+
+        - generic [ref=e490]: 3-6 weeks
+      - generic [ref=e491]:
+        - generic [ref=e493] [cursor=pointer]: AI Generate
+        - generic [ref=e495] [cursor=pointer]: Request Expert
+    - generic [ref=e496]:
+      - generic [ref=e497]: Admin Dashboard
+      - generic [ref=e498]: "Back-office dashboard and control room. Deliverables: Overview • Table views • Actions"
+      - generic [ref=e499]:
+        - generic [ref=e500]: ৳35,000+
+        - generic [ref=e501]: 1-3 weeks
+      - generic [ref=e502]:
+        - generic [ref=e504] [cursor=pointer]: AI Generate
+        - generic [ref=e506] [cursor=pointer]: Request Expert
+    - generic [ref=e507]:
+      - generic [ref=e508]: Client Portal
+      - generic [ref=e509]: "Client-facing portal for updates. Deliverables: Login • Status • Uploads"
+      - generic [ref=e510]:
+        - generic [ref=e511]: ৳35,000+
+        - generic [ref=e512]: 1-3 weeks
+      - generic [ref=e513]:
+        - generic [ref=e515] [cursor=pointer]: AI Generate
+        - generic [ref=e517] [cursor=pointer]: Request Expert
+    - generic [ref=e518]:
+      - generic [ref=e519]: CRM Development
+      - generic [ref=e520]: "Lead tracking and follow-up system. Deliverables: Lead table • Pipeline • Tasks"
+      - generic [ref=e521]:
+        - generic [ref=e522]: ৳45,000+
+        - generic [ref=e523]: 2-4 weeks
+      - generic [ref=e524]:
+        - generic [ref=e526] [cursor=pointer]: AI Generate
+        - generic [ref=e528] [cursor=pointer]: Request Expert
+    - generic [ref=e529]:
+      - generic [ref=e530]: Booking System
+      - generic [ref=e531]: "Schedule-based booking flow. Deliverables: Calendar • Slot logic • Notifications"
+      - generic [ref=e532]:
+        - generic [ref=e533]: ৳40,000+
+        - generic [ref=e534]: 2-3 weeks
+      - generic [ref=e535]:
+        - generic [ref=e537] [cursor=pointer]: AI Generate
+        - generic [ref=e539] [cursor=pointer]: Request Expert
+    - generic [ref=e540]:
+      - generic [ref=e541]: Inventory System
+      - generic [ref=e542]: "Stock and inventory management. Deliverables: Stock list • Adjustments • Alerts"
+      - generic [ref=e543]:
+        - generic [ref=e544]: ৳45,000+
+        - generic [ref=e545]: 2-4 weeks
+      - generic [ref=e546]:
+        - generic [ref=e548] [cursor=pointer]: AI Generate
+        - generic [ref=e550] [cursor=pointer]: Request Expert
+    - generic [ref=e551]:
+      - generic [ref=e552]: POS System
+      - generic [ref=e553]: "Retail POS for small businesses. Deliverables: Sales screen • Receipt • Cash flow"
+      - generic [ref=e554]:
+        - generic [ref=e555]: ৳50,000+
+        - generic [ref=e556]: 2-4 weeks
+      - generic [ref=e557]:
+        - generic [ref=e559] [cursor=pointer]: AI Generate
+        - generic [ref=e561] [cursor=pointer]: Request Expert
+    - generic [ref=e562]:
+      - generic [ref=e563]: Payment Proof System
+      - generic [ref=e564]: "Manual payment verification workflow. Deliverables: Upload flow • Admin verify • Status sync"
+      - generic [ref=e565]:
+        - generic [ref=e566]: ৳25,000+
+        - generic [ref=e567]: 1-2 weeks
+      - generic [ref=e568]:
+        - generic [ref=e570] [cursor=pointer]: AI Generate
+        - generic [ref=e572] [cursor=pointer]: Request Expert
+    - generic [ref=e573]:
+      - generic [ref=e574]: Marketplace Platform
+      - generic [ref=e575]: "Listing and purchase platform. Deliverables: Listings • Orders • Payments"
+      - generic [ref=e576]:
+        - generic [ref=e577]: ৳70,000+
+        - generic [ref=e578]: 3-6 weeks
+      - generic [ref=e579]:
+        - generic [ref=e581] [cursor=pointer]: AI Generate
+        - generic [ref=e583] [cursor=pointer]: Request Expert
+    - generic [ref=e584]:
+      - generic [ref=e585]: AI Tool Integration
+      - generic [ref=e586]: "AI engine and provider integration. Deliverables: Router • Tool catalog • History"
+      - generic [ref=e587]:
+        - generic [ref=e588]: ৳50,000+
+        - generic [ref=e589]: 2-4 weeks
+      - generic [ref=e590]:
+        - generic [ref=e592] [cursor=pointer]: AI Generate
+        - generic [ref=e594] [cursor=pointer]: Request Expert
+    - generic [ref=e595]:
+      - generic [ref=e596]: Chatbot Integration
+      - generic [ref=e597]: "Website and messenger chatbot setup. Deliverables: Bot flow • Fallbacks • Lead capture"
+      - generic [ref=e598]:
+        - generic [ref=e599]: ৳30,000+
+        - generic [ref=e600]: 1-3 weeks
+      - generic [ref=e601]:
+        - generic [ref=e603] [cursor=pointer]: AI Generate
+        - generic [ref=e605] [cursor=pointer]: Request Expert
+    - generic [ref=e606]:
+      - generic [ref=e607]: API Integration
+      - generic [ref=e608]: "Connect third-party APIs. Deliverables: API map • Endpoints • Testing"
+      - generic [ref=e609]:
+        - generic [ref=e610]: ৳25,000+
+        - generic [ref=e611]: 1-3 weeks
+      - generic [ref=e612]:
+        - generic [ref=e614] [cursor=pointer]: AI Generate
+        - generic [ref=e616] [cursor=pointer]: Request Expert
+    - generic [ref=e617]:
+      - generic [ref=e618]: Automation System
+      - generic [ref=e619]: "Simple workflow automations. Deliverables: Triggers • Actions • Rules"
+      - generic [ref=e620]:
+        - generic [ref=e621]: ৳35,000+
+        - generic [ref=e622]: 1-3 weeks
+      - generic [ref=e623]:
+        - generic [ref=e625] [cursor=pointer]: AI Generate
+        - generic [ref=e627] [cursor=pointer]: Request Expert
+    - generic [ref=e628]:
+      - generic [ref=e629]: Database Setup
+      - generic [ref=e630]: "Schema and data setup. Deliverables: Schema • Seeds • Policies"
+      - generic [ref=e631]:
+        - generic [ref=e632]: ৳20,000+
+        - generic [ref=e633]: 3-7 days
+      - generic [ref=e634]:
+        - generic [ref=e636] [cursor=pointer]: AI Generate
+        - generic [ref=e638] [cursor=pointer]: Request Expert
+    - generic [ref=e639]:
+      - generic [ref=e640]: Supabase/Firebase Setup
+      - generic [ref=e641]: "Backend and auth setup. Deliverables: Auth • Schema • Storage"
+      - generic [ref=e642]:
+        - generic [ref=e643]: ৳25,000+
+        - generic [ref=e644]: 4-7 days
+      - generic [ref=e645]:
+        - generic [ref=e647] [cursor=pointer]: AI Generate
+        - generic [ref=e649] [cursor=pointer]: Request Expert
+    - generic [ref=e650]:
+      - generic [ref=e651]: Backend API Development
+      - generic [ref=e652]: "API development and integration. Deliverables: Routes • Auth • Testing"
+      - generic [ref=e653]:
+        - generic [ref=e654]: ৳50,000+
+        - generic [ref=e655]: 2-4 weeks
+      - generic [ref=e656]:
+        - generic [ref=e658] [cursor=pointer]: AI Generate
+        - generic [ref=e660] [cursor=pointer]: Request Expert
+    - generic [ref=e661]:
+      - generic [ref=e662]: UI/UX Design
+      - generic [ref=e663]: "Premium screen and flow design. Deliverables: Wireframe • Visual system • Prototype"
+      - generic [ref=e664]:
+        - generic [ref=e665]: ৳25,000+
+        - generic [ref=e666]: 5-10 days
+      - generic [ref=e667]:
+        - generic [ref=e669] [cursor=pointer]: AI Generate
+        - generic [ref=e671] [cursor=pointer]: Request Expert
+    - generic [ref=e672]:
+      - generic [ref=e673]: App Redesign
+      - generic [ref=e674]: "Make the current product feel premium. Deliverables: Audit • New UI • Refactor plan"
+      - generic [ref=e675]:
+        - generic [ref=e676]: ৳35,000+
+        - generic [ref=e677]: 1-3 weeks
+      - generic [ref=e678]:
+        - generic [ref=e680] [cursor=pointer]: AI Generate
+        - generic [ref=e682] [cursor=pointer]: Request Expert
+    - generic [ref=e683]:
+      - generic [ref=e684]: Maintenance & Support
+      - generic [ref=e685]: "Ongoing fixes and small updates. Deliverables: Bug fixes • Updates • Support"
+      - generic [ref=e686]:
+        - generic [ref=e687]: ৳15,000+
+        - generic [ref=e688]: Monthly
+      - generic [ref=e689]:
+        - generic [ref=e691] [cursor=pointer]: AI Generate
+        - generic [ref=e693] [cursor=pointer]: Request Expert

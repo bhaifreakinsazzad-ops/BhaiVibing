@@ -1,0 +1,48 @@
+- generic [ref=e8]:
+  - generic [ref=e9]:
+    - generic [ref=e11] [cursor=pointer]: 
+    - generic [ref=e12]: AI Business Content Generator
+    - generic [ref=e14] [cursor=pointer]: 
+  - generic [ref=e16]:
+    - generic [ref=e17]:
+      - generic [ref=e18]: Business Type
+      - generic [ref=e20] [cursor=pointer]:
+        - generic [ref=e21]: E-commerce Store
+        - generic [ref=e22]: 
+    - generic [ref=e23]:
+      - generic [ref=e24]: Business Name (optional)
+      - 'textbox "যেমন: GlowMart BD" [ref=e25]': QA Biz
+    - generic [ref=e26]:
+      - generic [ref=e27]: Target Audience
+      - generic [ref=e29] [cursor=pointer]:
+        - generic [ref=e30]: Young Adults (18-30)
+        - generic [ref=e31]: 
+    - generic [ref=e32]:
+      - generic [ref=e33]: District / City
+      - textbox "Dhaka, Chattogram..." [ref=e34]: Dhaka
+    - generic [ref=e35]:
+      - generic [ref=e36]: Product / Service
+      - textbox "Skincare Products" [active] [ref=e37]: Organic Skincare
+    - generic [ref=e38]:
+      - generic [ref=e39]: Goal
+      - generic [ref=e41] [cursor=pointer]:
+        - generic [ref=e42]: Brand Awareness & Sales
+        - generic [ref=e43]: 
+    - generic [ref=e44]:
+      - generic [ref=e45]: Tone
+      - generic [ref=e47] [cursor=pointer]:
+        - generic [ref=e48]: Friendly & Persuasive
+        - generic [ref=e49]: 
+    - generic [ref=e50]:
+      - generic [ref=e51]: Output Language
+      - generic [ref=e53] [cursor=pointer]:
+        - generic [ref=e54]: Bangla
+        - generic [ref=e55]: 
+    - generic [ref=e56]:
+      - generic [ref=e57]: Output Type
+      - generic [ref=e59] [cursor=pointer]:
+        - generic [ref=e60]: All 10 sections
+        - generic [ref=e61]: 
+    - generic [ref=e62] [cursor=pointer]:
+      - generic [ref=e63]: 
+      - generic [ref=e64]: Generate Content ✨
